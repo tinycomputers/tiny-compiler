@@ -37,8 +37,8 @@ faked; host-side work is always labelled as host work.
 - Phase 10 (done): CodeMirror source editor (`SourceEditor.tsx`).
 - Phase 11 (done): landing-page hero clip (`web/public/hero.webm`, recorded by `web/scripts/record-hero.mjs`).
 - Done: `main` is the GitHub default branch and holds the full project; Vercel production serves it.
-- Open, needs the user: README links in the tiny-gpu and tiny-tpu repos. Branches `docs/link-tiny-compiler` are pushed to
-  `tinycomputers/tiny-gpu` and `tinycomputers/tiny-tpu` (those repos moved there); no PRs opened yet.
+- Done: README links in the tiny-gpu and tiny-tpu repos are on their `main` branches. Pin submodules only to commits on
+  the target repo's `main`.
 
 ## Fixed decisions (do not re-litigate; change only via docs/ARCHITECTURE.md)
 | Decision | Choice |
