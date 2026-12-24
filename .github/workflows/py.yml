@@ -2,9 +2,9 @@ name: py
 
 on:
   push:
-    paths: ["tinyc/**", "runtime/**", "tests/**", "examples/**", "targets/**", "pyproject.toml", ".github/workflows/py.yml"]
+    paths: ["**.py", "tinyc/**", "runtime/**", "tests/**", "examples/**", "targets/**", "pyproject.toml", ".github/workflows/py.yml"]
   pull_request:
-    paths: ["tinyc/**", "runtime/**", "tests/**", "examples/**", "targets/**", "pyproject.toml", ".github/workflows/py.yml"]
+    paths: ["**.py", "tinyc/**", "runtime/**", "tests/**", "examples/**", "targets/**", "pyproject.toml", ".github/workflows/py.yml"]
 
 jobs:
   test:
