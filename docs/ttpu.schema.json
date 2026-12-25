@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/deaneeth/tiny-compiler/docs/ttpu.schema.json",
+  "$id": "https://github.com/tinycomputers/tiny-compiler/docs/ttpu.schema.json",
   "title": "ttpu program (version 1)",
   "type": "object",
   "required": ["format", "version", "tile", "name", "buffers", "inputs", "outputs", "commands", "estimate"],

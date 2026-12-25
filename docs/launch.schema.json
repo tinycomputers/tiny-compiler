@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/deaneeth/tiny-compiler/docs/launch.schema.json",
+  "$id": "https://github.com/tinycomputers/tiny-compiler/docs/launch.schema.json",
   "title": "tgpu launch document (version 1)",
   "type": "object",
   "required": ["format", "version", "name", "num_registers", "mem_size", "buffers", "inputs", "outputs", "kernels", "estimate"],

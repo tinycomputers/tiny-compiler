@@ -4,8 +4,8 @@
 > Write `C = relu(A @ B)` once; TinyCompiler lowers it either to **tiny-gpu** SIMT assembly
 > (`.tgpu`) or to a **tiny-tpu** tile schedule (`.ttpu.json`), runs it on the real simulator /
 > real RTL, and shows every pass in the browser.
-> Fourth project in the series after [tiny-gpu](https://github.com/deaneeth/tiny-gpu),
-> [tiny-tpu](https://github.com/deaneeth/tiny-tpu) and tiny-cpu. It is the software layer that
+> Fourth project in the series after [tiny-gpu](https://github.com/tinycomputers/tiny-gpu),
+> [tiny-tpu](https://github.com/tinycomputers/tiny-tpu) and tiny-cpu. It is the software layer that
 > ties the hardware projects together.
 
 Same rule as the hardware projects: **nothing on screen is faked.** Every number in the UI
