@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/assets/logo.png" alt="TinyCompiler logo: a 4 by 4 systolic array with a wave of light moving diagonally through it" width="128" height="128" />
+  <img src="docs/assets/logo.png" alt="TinyCompiler logo" width="128" height="128" />
 
   <h1>TinyCompiler</h1>
 
