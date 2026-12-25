@@ -467,7 +467,7 @@ cd web && pnpm lint && pnpm typecheck && pnpm test && pnpm build
 
 ## 14. First week, concretely
 
-1. Create `deaneeth/tiny-compiler`; add the submodules `targets/tiny-gpu`, `targets/tiny-tpu`;
+1. Create `tinycomputers/tiny-compiler`; add the submodules `targets/tiny-gpu`, `targets/tiny-tpu`;
    copy `.editorconfig` and the web config from tiny-tpu; write CLAUDE/AGENTS/CONTEXT.
 2. `scripts/env.sh` + venv; `pip install -e targets/tiny-gpu --no-deps`.
 3. `runtime/gpu_runner.py` running tiny-gpu's `vector_add.tgpu` from pytest.
