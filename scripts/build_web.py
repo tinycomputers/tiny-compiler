@@ -114,7 +114,7 @@ def _rewrite_links(text: str) -> str:
         if target.endswith(".md") and target.startswith("docs/"):
             return f"[{label}]({slugs.get(target[5:], target)})"
         if not target.startswith(("http", "#", "/")):
-            return f"[{label}](https://github.com/deaneeth/tiny-compiler/blob/main/{target})"
+            return f"[{label}](https://github.com/tinycomputers/tiny-compiler/blob/main/{target})"
         return m.group(0)
 
     return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", fix, text)

@@ -4,8 +4,8 @@
 > Write `C = relu(A @ B)` once; TinyCompiler lowers it either to **tiny-gpu** SIMT assembly
 > (`.tgpu`) or to a **tiny-tpu** tile schedule (`.ttpu.json`), runs it on the real simulator /
 > real RTL, and shows every pass in the browser.
-> Fourth project in the series after [tiny-gpu](https://github.com/deaneeth/tiny-gpu),
-> [tiny-tpu](https://github.com/deaneeth/tiny-tpu) and tiny-cpu. It is the software layer that
+> Fourth project in the series after [tiny-gpu](https://github.com/tinycomputers/tiny-gpu),
+> [tiny-tpu](https://github.com/tinycomputers/tiny-tpu) and tiny-cpu. It is the software layer that
 > ties the hardware projects together.
 
 Same rule as the hardware projects: **nothing on screen is faked.** Every number in the UI
@@ -467,7 +467,7 @@ cd web && pnpm lint && pnpm typecheck && pnpm test && pnpm build
 
 ## 14. First week, concretely
 
-1. Create `deaneeth/tiny-compiler`; add the submodules `targets/tiny-gpu`, `targets/tiny-tpu`;
+1. Create `tinycomputers/tiny-compiler`; add the submodules `targets/tiny-gpu`, `targets/tiny-tpu`;
    copy `.editorconfig` and the web config from tiny-tpu; write CLAUDE/AGENTS/CONTEXT.
 2. `scripts/env.sh` + venv; `pip install -e targets/tiny-gpu --no-deps`.
 3. `runtime/gpu_runner.py` running tiny-gpu's `vector_add.tgpu` from pytest.

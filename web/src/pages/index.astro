@@ -7,8 +7,8 @@ import Base from "../layouts/Base.astro";
       <h1 style="font-size: 28px">One tensor program. Two real chips. Bit-exact.</h1>
       <p style="font-size: 17px; max-width: 720px">
         TinyCompiler turns <code>C = relu(A @ B)</code> into
-        <a href="https://github.com/deaneeth/tiny-gpu">tiny-gpu</a> SIMT kernels and into a
-        <a href="https://github.com/deaneeth/tiny-tpu">tiny-tpu</a> tile schedule. Both run on the real
+        <a href="https://github.com/tinycomputers/tiny-gpu">tiny-gpu</a> SIMT kernels and into a
+        <a href="https://github.com/tinycomputers/tiny-tpu">tiny-tpu</a> tile schedule. Both run on the real
         simulator and the real RTL, and both match numpy exactly.
       </p>
       <p><a href="/app"><button class="primary">Open the Compiler Explorer</button></a> <a href="/docs/" style="margin-left: 12px">Read the docs</a></p>
@@ -56,9 +56,10 @@ import Base from "../layouts/Base.astro";
     </section>
 
     <p class="muted">
-      TinyCompiler is the fourth project in a series with
-      <a href="https://github.com/deaneeth/tiny-gpu">tiny-gpu</a>,
-      <a href="https://github.com/deaneeth/tiny-tpu">tiny-tpu</a> and tiny-cpu.
+      TinyCompiler is part of <a href="https://tinycomputers.vercel.app">Tiny Computers</a>, with
+      <a href="https://github.com/tinycomputers/tiny-gpu">tiny-gpu</a>,
+      <a href="https://github.com/tinycomputers/tiny-tpu">tiny-tpu</a>, <a href="https://github.com/tinycomputers/tiny-cpu">tiny-cpu</a> and
+      <a href="https://github.com/tinycomputers/tiny-attention">tiny-attention</a>.
     </p>
   </main>
 </Base>
